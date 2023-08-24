@@ -1,1 +1,1 @@
-Welcome to the AiProjects wiki!
+Welcome to the AI Projects wiki from AI2BC Company!
